@@ -1,0 +1,38 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    background-color:darkslateblue;
+}
+h1 {
+    color:goldenrod;
+    font-size: 5rem;
+    text-align: center;
+}
+
+#increase {
+    background-color: rgb(107, 255, 151);
+}
+#increase:hover {
+  background-color:rgb(47, 194, 37);
+}
+
+#decrease {
+    background-color: rgb(255, 107, 107);
+}
+#decrease:hover {
+  background-color:rgb(216, 0, 0);
+}
+
+button {
+     font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 15px 30px; 
+    font-size: 20px; 
+        font-variant:small-caps; 
+
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
